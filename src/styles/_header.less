@@ -1,0 +1,29 @@
+header {
+    background-color: @corFundo;
+    padding: @paddingPadrao 0;
+
+    .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    nav ul.menu {
+        display: flex;
+        list-style: none;
+
+        li {
+            margin-left: @paddingPadrao;
+
+            a {
+                color: @corTexto;
+                text-decoration: none;
+                .transition(color, 0.2s);
+
+                &:hover {
+                    color: @cores[primario];
+                }
+            }
+        }
+    }
+}
